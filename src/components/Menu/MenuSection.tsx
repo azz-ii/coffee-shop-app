@@ -18,7 +18,8 @@ export function MenuSection() {
             <div className="h-1 w-12 bg-gradient-to-l from-amber-600 to-transparent rounded-full" />
           </div>
           <p className="text-coffee-300 text-lg mt-6 max-w-2xl mx-auto">
-            Carefully curated dishes crafted with premium ingredients and culinary expertise
+            Carefully curated dishes crafted with premium ingredients and
+            culinary expertise
           </p>
         </div>
 
